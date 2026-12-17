@@ -1,0 +1,26 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"network": "نیٹ ورک",
+	"network-desc": "اپݨے وکی ورقیاں وچ متعامل نیٹ ورک تصور شامل کرݨ ݙیندے",
+	"network-aria": "{{PLURAL:$1|ورقے|ورقیاں}} $2 کیتے ٻاہر آوݨ آلے تے اندر آوݨ آلے ڳانڈھے ݙکھاوݨ آلا نیٹ ورک تصور",
+	"pagenetwork-pages-field-label": "ورقے",
+	"pagenetwork-pages-field-help": "او ورقے یا ورقیاں دے ناں جنہاں کیتے ڳانڈھے ݙکھاوݨے ہن، ہک سطر وچ ہک۔ طے شدہ طور تے مین ورقہ۔",
+	"pagenetwork-exclude-field-label": "ورقے خارج کرو",
+	"pagenetwork-exclude-field-help": "نیٹ ورک گراف توں خارج کرݨ آلے ورقے، ہک سطر وچ ہک۔",
+	"pagenetwork-excludedNamespaces-field-label": "ناں تھاں خارج کرو",
+	"pagenetwork-excludedNamespaces-field-help": "نیٹ ورک گراف توں خارج کرݨ آلے ناں تھاں۔",
+	"pagenetwork-class-field-label": "CSS کلاساں",
+	"pagenetwork-class-field-help": "نیٹ ورک گراف وچ شامل کرݨ کیتے ودھ css کلاس، خالی جاہ نال جدا کیتیاں۔",
+	"pagenetwork-options-field-label": "گراف آپشناں",
+	"pagenetwork-options-field-help": "vis.js گراف آپشناں نال JSON بݨتر۔",
+	"pagenetwork-enableDisplayTitle-field-label": "نمائش سرخی فعال کرو",
+	"pagenetwork-enableDisplayTitle-field-help": "کیا ورقہ سرخی یا نمائش سرخی نوڈ لیبل دے طور تے ݙکھاوݨی چاہیدی ہے؟",
+	"pagenetwork-labelMaxLength-field-label": "زیادہ توں زیادہ لیبل لمبائی",
+	"pagenetwork-labelMaxLength-field-help": "نوڈ دے لیبل دی زیادہ توں زیادہ عبارت لمبائی یا 0 اگر لامحدود ہے۔ اگر نوڈ لیبل کٹݨا پئے تاں ایلپسس (…) شامل کر ݙتا ویسے۔",
+	"pagenetwork-basic-tab-label": "بنیادی آپشناں",
+	"pagenetwork-advanced-tab-label": "جدید آپشناں"
+}
